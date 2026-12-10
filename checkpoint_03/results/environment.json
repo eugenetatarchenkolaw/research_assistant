@@ -1,0 +1,121 @@
+{
+  "python": "3.12.16",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "inference_threads": 4,
+  "batch_size": 12,
+  "max_tokens": 256,
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "onnxruntime": "1.23.2",
+    "tokenizers": "0.22.1",
+    "transformers": "4.57.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "PyMuPDF": "1.26.7",
+    "nltk": "3.9.2"
+  },
+  "corpus_sha256": "959e662894c79d16cb8be7b61000071045de0144381e682611f38b0ec1f67369",
+  "questions_sha256": "ad1bca8caaa07b2a3041dcc43cc217593f26f277427e68e48429228fdd792098",
+  "models": {
+    "GV-distill": {
+      "repository": "GeniusVoice/mmarco-mMiniLMv2-L4-H384-v1-distilled",
+      "revision": "becacf7b93be80205c06d637570cef17f2eb7b20",
+      "files": {
+        "config.json": {
+          "sha256": "dab0637dc8273a89a9f91f05c6391895b1fe1fd7ba462d21c146975440aeff05",
+          "bytes": 879
+        },
+        "tokenizer.json": {
+          "sha256": "46afe88da5fd71bdbab5cfab5e84c1adce59c246ea5f9341bbecef061891d0a7",
+          "bytes": 17082913
+        },
+        "pytorch_model.bin": {
+          "sha256": "aa40d5fa49e8cb0ae9bacc035b0c8ccc4951c35a5d948684d57968f7f2e300ab",
+          "bytes": 406706487
+        }
+      },
+      "layers": 3,
+      "hidden_size": 384
+    },
+    "UNICAMP-v1": {
+      "repository": "unicamp-dl/mMiniLM-L6-v2-mmarco-v1",
+      "revision": "8d896aa5cb826f1a56eda9fd3d1573799cb75aed",
+      "files": {
+        "config.json": {
+          "sha256": "17b9a78bcf95b2747e47415725b525f4ff6884702817e1a90554583ce8d2df4c",
+          "bytes": 883
+        },
+        "tokenizer.json": {
+          "sha256": "88a110b88374cf7dd0410ec6ba58c076d89bd60cdbd48955e7cea1f6748de2c0",
+          "bytes": 9096900
+        },
+        "pytorch_model.bin": {
+          "sha256": "7b6e7330c2e1c26d704fe7f3133dc6a36f32866309e91cf134460618b6d487af",
+          "bytes": 428023405
+        }
+      },
+      "layers": 6,
+      "hidden_size": 384
+    },
+    "UNICAMP-v2": {
+      "repository": "unicamp-dl/mMiniLM-L6-v2-mmarco-v2",
+      "revision": "8ed6820748716827e99e8f39505eaa121169c1a1",
+      "files": {
+        "config.json": {
+          "sha256": "63b22ce780f625569e1ef76ef32de32d605a9964056171d99a711d188be9dd1f",
+          "bytes": 886
+        },
+        "tokenizer.json": {
+          "sha256": "bb9b918c5b9eddf4c30e8c1e735f3adde8dd3dab7773015295008f289f50ead4",
+          "bytes": 9081518
+        },
+        "pytorch_model.bin": {
+          "sha256": "4d8c8ebbe711409bcaa613f496e2029c7e31a487edb80ad5691020ef2b0205cb",
+          "bytes": 428023405
+        }
+      },
+      "layers": 6,
+      "hidden_size": 384
+    },
+    "multi-L6": {
+      "repository": "nreimers/mmarco-mMiniLMv2-L6-H384-v1",
+      "revision": "4ceabf2d1e212e16da0d1fb94d5dea66a9a1cca0",
+      "files": {
+        "config.json": {
+          "sha256": "04fc264314c4b1d6f878adff70961c92134437439a4a02dc884f9b4f409af802",
+          "bytes": 811
+        },
+        "tokenizer.json": {
+          "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+          "bytes": 17082660
+        },
+        "pytorch_model.bin": {
+          "sha256": "795f7056ac9d129f5a7fe4bb77cda35cbefa5e5e98b507cf8ee0b2c6db122796",
+          "bytes": 428014765
+        }
+      },
+      "layers": 6,
+      "hidden_size": 384
+    },
+    "multi-L12": {
+      "repository": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+      "files": {
+        "config.json": {
+          "sha256": "cc2cfe51aa3fd759d21d21acf5dfd6994aa67a3c9210636d22e143699d336c77",
+          "bytes": 891
+        },
+        "tokenizer.json": {
+          "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+          "bytes": 17082660
+        },
+        "onnx/model_qint8_avx512_vnni.onnx": {
+          "sha256": "1825907d6c1a9001ff78124780bbde20a614a8c3df3b63409cf3c72c6fe5c8b4",
+          "bytes": 118620017
+        }
+      },
+      "layers": 12,
+      "hidden_size": 384
+    }
+  }
+}
