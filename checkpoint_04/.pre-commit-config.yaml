@@ -1,0 +1,33 @@
+repos:
+  - repo: local
+    hooks:
+      - id: isort
+        name: isort
+        language: system
+        entry: python checkpoint_04/check.py isort
+        files: ^checkpoint_04/
+        pass_filenames: false
+      - id: black
+        name: black
+        language: system
+        entry: python checkpoint_04/check.py black
+        files: ^checkpoint_04/
+        pass_filenames: false
+      - id: flake8
+        name: flake8
+        language: system
+        entry: python checkpoint_04/check.py flake8
+        files: ^checkpoint_04/
+        pass_filenames: false
+      - id: ruff
+        name: ruff check
+        language: system
+        entry: python checkpoint_04/check.py ruff check
+        files: ^checkpoint_04/
+        pass_filenames: false
+      - id: mypy
+        name: mypy
+        language: system
+        entry: python checkpoint_04/check.py mypy
+        files: ^checkpoint_04/
+        pass_filenames: false
